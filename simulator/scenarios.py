@@ -1,0 +1,16 @@
+NORMAL = "NORMAL"
+HARD_BRAKE = "HARD_BRAKE"
+CRASH = "CRASH"
+
+SCENARIOS = [
+    NORMAL,
+    NORMAL,
+    NORMAL,
+    NORMAL,
+    NORMAL,
+    HARD_BRAKE,
+    NORMAL,
+    NORMAL,
+    NORMAL,
+    CRASH
+]
